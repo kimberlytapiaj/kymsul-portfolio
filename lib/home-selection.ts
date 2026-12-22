@@ -78,7 +78,7 @@ export const workAreas: WorkArea[] = [
     key: 'identidad',
     title: { es: 'Identidad de marca', en: 'Brand identity' },
     pieces: [
-      { id: 'zealix', image: '/zealix/Portada.jpg' },
+      { id: 'zealix', image: '/assets/zealix/zealix-manual-mockup.jpg' },
       { id: 'bardana' },
       { id: 'motion-centre' },
     ],

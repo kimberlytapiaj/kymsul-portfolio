@@ -69,7 +69,7 @@ export const projects: Project[] = [
     },
     category: 'BRANDING · SOCIAL MEDIA',
     year: '2024 — 2026',
-    image: '/zealix/Portada.jpg',
+    image: '/assets/thumbnail-zealix.jpg',
     accentColor: 'white',
     tagline: 'Naming, identidad visual y sistema de marca para SaaS restaurantero.',
     tags: ['Naming', 'Identidad visual', 'Brand guidelines', 'Manual de marca', 'Papelería', 'Social media'],
