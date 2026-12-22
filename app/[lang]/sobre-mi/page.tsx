@@ -25,7 +25,7 @@ const STORY: { when: L; name: string; role: string; line: L; image: string; plat
     name: 'Zealix',
     role: 'Brand Design & Visual Lead',
     line: { es: 'Naming e identidad visual de un SaaS, desde cero.', en: 'Naming and visual identity for a SaaS, from scratch.' },
-    image: '/assets/thumbnail-zealix.jpg',
+    image: '/zealix/Portada.jpg',
     plate: 'linear-gradient(157deg, #c9b6ff 0%, #6d35e8 46%, #1a1030 100%)',
     href: '/proyectos/zealix',
   },
